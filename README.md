@@ -1,23 +1,16 @@
 # NOXA CLIENT
 
-A small Fabric client-side starter for Minecraft Java Edition 26.3.
+A client-side Fabric mod for Minecraft Java Edition 26.3.
 
-## Included
-- NOXA HUD showing FPS and player coordinates
-- Right Shift toggles the HUD
-- GitHub Actions workflow that attempts to build the mod and uploads the JAR artifact
+- HUD with FPS and coordinates
+- Toggle Sprint
+- Ping, CPS, keystrokes and armor status
+- Glow crosshair and rainbow theme
+- Right Shift menu to turn features on and off (settings are saved)
+
+## Requirements
+Fabric Loader 0.20.1 or newer and Fabric API for 26.3.
 
 ## Build
-Requires Java 25 and Gradle. Run:
-
-```bash
-gradle build
-```
-
-The mod JAR will be placed in `build/libs/` if the build succeeds.
-
-## GitHub upload
-Upload the contents of this folder to the root of your GitHub repository. Keep the `.github`, `gradle`, and `src` folders.
-
-## Note
-This is a starter project, not a finished feature-rich client. The Minecraft/Fabric 26.3 dependency versions and APIs have not been verified by a successful build in this environment.
+With Java 25: `./gradlew build` (Windows: `gradlew.bat build`).
+The jar appears in `build/libs/`. GitHub Actions also builds it on every push.

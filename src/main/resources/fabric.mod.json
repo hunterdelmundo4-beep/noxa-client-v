@@ -3,15 +3,16 @@
   "id": "noxa",
   "version": "${version}",
   "name": "NOXA CLIENT",
-  "description": "A lightweight client-side HUD starter for Fabric.",
+  "description": "A lightweight client-side HUD with FPS, coordinates and Toggle Sprint.",
   "authors": ["NOXA"],
+  "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": ["dev.noxa.client.NoxaClient"]
   },
   "depends": {
-    "fabricloader": ">=0.19.3",
-    "minecraft": "26.3",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
     "java": ">=25",
     "fabric-api": "*"
   }
